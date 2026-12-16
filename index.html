@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="hi-Latn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>All-in-One Pro</title><meta name="theme-color" content="#9333ff">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css"></head><body>
+<header><h1>All-in-One Pro</h1><button id="theme">Theme</button></header>
+<main>
+<input id="search" type="search" placeholder="Tools aur files search karein" aria-label="Search">
+<section data-view="home"><h2>Tools</h2><div id="tools" class="grid"></div><h2>Recent files</h2><div id="recent"></div></section>
+<section data-view="files" hidden><h2>Meri files</h2><button class="pri" id="import">Files import karein</button><div class="row"><select id="type" aria-label="File type"><option value="">Sab types</option><option value="pdf">PDF</option><option value="doc,docx,odt,rtf">Documents</option><option value="xls,xlsx,csv,ods">Sheets</option><option value="ppt,pptx,odp">Slides</option><option value="txt,xml,json,html,htm,epub,md">Text/EPUB</option></select><select id="sort" aria-label="Sort"><option value="new">Naye pehle</option><option value="name">Naam</option><option value="size">Bade pehle</option></select><button id="layout">Grid/List</button></div><div id="files"></div></section>
+<section data-view="fav" hidden><h2>Favorites</h2><div id="favs"></div></section>
+</main>
+<nav><a href="#home">Home</a><a href="#files">Files</a><a href="#fav">Favorites</a></nav>
+<input type="file" id="picker" multiple hidden>
+<dialog id="modal"><p></p><form method="dialog"><button value="no">Cancel</button><button value="yes" class="pri">Haan</button></form></dialog>
+<dialog id="viewer"><h2 id="vtitle"></h2><small id="vinfo"></small><div id="vbody"></div><form method="dialog"><button>Band karein</button></form></dialog>
+<div id="toast" role="status"></div><div id="loader" hidden>Ho raha hai…</div>
+<script type="module" src="js/app.js"></script>
+</body></html>
